@@ -1,0 +1,6 @@
+version,cores,tiempo_total_s,tiempo_calculo_s,speedup_total,speedup_calculo,eficiencia_total
+secuencial,1,5.6990,5.6908,1.0000,1.0000,1.0000
+paralelo,1,6.1991,5.6433,0.9193,1.0084,0.9193
+paralelo,2,4.1159,3.5484,1.3846,1.6038,0.6923
+paralelo,4,2.2920,1.6872,2.4865,3.3729,0.6216
+paralelo,8,2.1472,1.3833,2.6542,4.1139,0.3318

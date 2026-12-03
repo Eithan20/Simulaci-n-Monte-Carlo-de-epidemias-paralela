@@ -1,0 +1,31 @@
+{
+  "parametros": {
+    "alto": 1000,
+    "ancho": 1000,
+    "dias": 365,
+    "beta": 0.06,
+    "gamma": 0.1,
+    "mu": 0.002,
+    "iniciales": 100,
+    "variacion": 0.5,
+    "semilla": 12345
+  },
+  "resumen": {
+    "pico_infectados": 30115,
+    "dia_pico": 256,
+    "infectados_acumulados": 779668,
+    "tasa_ataque": 0.779668,
+    "recuperados": 746513,
+    "fallecidos": 14971,
+    "duracion_dias": null,
+    "R0_medido": 2.7880000000000003,
+    "R0_teorico": 3.0792917628945338
+  },
+  "tiempo_total_s": 6.4451490999999805,
+  "tiempo_calculo_s": 6.4254684,
+  "procesos": 1,
+  "bloques": [
+    1,
+    1
+  ]
+}
